@@ -32,7 +32,6 @@
     margin: 0 auto;
   }
 
-  /* Header */
   .header {
     text-align: center;
     padding: 48px 40px 36px;
@@ -75,9 +74,7 @@
     position: relative;
   }
 
-  .header-title span {
-    color: var(--gold-light);
-  }
+  .header-title span { color: var(--gold-light); }
 
   .header-subtitle {
     margin-top: 16px;
@@ -89,25 +86,26 @@
   }
 
   .header-url {
-    margin-top: 10px;
-    font-size: 12px;
-    color: var(--gold);
-    opacity: 0.8;
+    margin-top: 14px;
+    font-size: 18px;
     position: relative;
     letter-spacing: 1px;
   }
 
-  /* Divider ornament */
+  .header-url a {
+    color: var(--gold-light);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: opacity 0.15s;
+  }
+
+  .header-url a:hover { opacity: 0.75; }
+
   .ornament {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 0 40px;
     background: var(--gold);
     height: 3px;
   }
 
-  /* Body */
   .body {
     background: var(--cream);
     border: 1px solid var(--border);
@@ -116,10 +114,7 @@
     padding: 40px;
   }
 
-  /* Section */
-  .section {
-    margin-bottom: 36px;
-  }
+  .section { margin-bottom: 36px; }
 
   .section-title {
     font-family: 'Playfair Display', serif;
@@ -133,7 +128,6 @@
     margin-bottom: 18px;
   }
 
-  /* Stats row */
   .stats-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -167,16 +161,13 @@
     line-height: 1.4;
   }
 
-  /* Main table */
   table {
     width: 100%;
     border-collapse: collapse;
     font-size: 13.5px;
   }
 
-  thead tr {
-    background: var(--ink);
-  }
+  thead tr { background: var(--ink); }
 
   thead th {
     padding: 12px 16px;
@@ -216,7 +207,6 @@
     font-weight: 300;
   }
 
-  /* Tags */
   .tags {
     display: flex;
     flex-wrap: wrap;
@@ -238,7 +228,6 @@
     color: var(--rust);
   }
 
-  /* Value props */
   .props-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -267,7 +256,6 @@
     line-height: 1.5;
   }
 
-  /* Footer */
   .footer {
     margin-top: 36px;
     padding-top: 24px;
@@ -275,7 +263,7 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    flex-wrap: gap;
+    flex-wrap: wrap;
     gap: 16px;
   }
 
@@ -317,13 +305,12 @@
     <div class="header-label">Academic Writing Service · Detailed Overview</div>
     <div class="header-title">Leo<span>Essays</span></div>
     <div class="header-subtitle">Expert academic help, right when you need it</div>
-    <a href="https://leoessays.com/" target="_blank" class="header-url">leoessays.com →</a>
+    <div class="header-url"><a href="https://leoessays.com/?rt=zurMRgjF" target="_blank">leoessays.com</a></div>
   </div>
   <div class="ornament"></div>
 
   <div class="body">
 
-    <!-- Key Metrics -->
     <div class="section">
       <div class="section-title">Key Metrics</div>
       <div class="stats-grid">
@@ -346,20 +333,16 @@
       </div>
     </div>
 
-    <!-- General Info Table -->
     <div class="section">
       <div class="section-title">General Information</div>
       <table>
         <thead>
-          <tr>
-            <th>Parameter</th>
-            <th>Details</th>
-          </tr>
+          <tr><th>Parameter</th><th>Details</th></tr>
         </thead>
         <tbody>
           <tr>
             <td class="td-key">Website</td>
-            <td class="td-val">leoessays.com</td>
+            <td class="td-val"><a href="https://leoessays.com/?rt=zurMRgjF" target="_blank" style="color:var(--rust);">leoessays.com</a></td>
           </tr>
           <tr>
             <td class="td-key">Service Type</td>
@@ -385,7 +368,6 @@
       </table>
     </div>
 
-    <!-- Services Table -->
     <div class="section">
       <div class="section-title">Supported Paper Types</div>
       <div class="tags">
@@ -414,15 +396,11 @@
 
     <hr class="divider-line">
 
-    <!-- How It Works -->
     <div class="section">
       <div class="section-title">How It Works — 5 Steps</div>
       <table>
         <thead>
-          <tr>
-            <th>Step</th>
-            <th>Action</th>
-          </tr>
+          <tr><th>Step</th><th>Action</th></tr>
         </thead>
         <tbody>
           <tr>
@@ -449,7 +427,6 @@
       </table>
     </div>
 
-    <!-- Value Props -->
     <div class="section">
       <div class="section-title">Core Value Propositions</div>
       <div class="props-grid">
@@ -482,15 +459,11 @@
 
     <hr class="divider-line">
 
-    <!-- Policies & Support -->
     <div class="section">
       <div class="section-title">Policies & Support</div>
       <table>
         <thead>
-          <tr>
-            <th>Policy / Feature</th>
-            <th>Description</th>
-          </tr>
+          <tr><th>Policy / Feature</th><th>Description</th></tr>
         </thead>
         <tbody>
           <tr>
@@ -517,13 +490,12 @@
       </table>
     </div>
 
-    <!-- Footer -->
     <div class="footer">
       <div class="footer-left">
         <strong style="font-weight:500;color:var(--ink);">Legal Notice:</strong> LeoEssays is operated by EndeGenie Tech LTD (Cyprus). All expert notes are strictly for research and study reference purposes. The service does not endorse or condone plagiarism in any form.
       </div>
       <div class="footer-badge">
-        leoessays.com<br>© 2026 All Rights Reserved
+        <a href="https://leoessays.com/?rt=zurMRgjF" target="_blank" style="color:var(--gold);text-decoration:none;">leoessays.com</a><br>© 2026 All Rights Reserved
       </div>
     </div>
 
